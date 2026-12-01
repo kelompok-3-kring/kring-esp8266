@@ -18,8 +18,8 @@
 #define DHT_TYPE DHT22
 
 // --- 2. KONFIGURASI WIFI & ENDPOINT AZURE (HTTPS) ---
-const char* ssid = "Leon";
-const char* password = "lionelwangka";
+const char* ssid = "[SSID WIFI HOTSPOT/ACCESS POINT]";
+const char* password = "[PASSWORD WIFI HOTSPOT/ACCESS POINT]";
 const char* api_url = "https://kring-ckhyedahhsd8bfbk.indonesiacentral-01.azurewebsites.net/api/iot/telemetry";
 
 // Identitas Station & Token (Samakan dengan Environment Variables di Azure jika diisi)
